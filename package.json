@@ -1,0 +1,49 @@
+{
+  "name": "legal-intake-agent-starter",
+  "version": "0.1.0",
+  "description": "Open-source vertical AI agent starter for legal intake, structured fact extraction, viability scoring, and case briefs.",
+  "license": "MIT",
+  "author": "Abubakar / DotXeven",
+  "homepage": "https://dotxeven.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abubakar-27/legal-intake-agent-starter.git"
+  },
+  "keywords": [
+    "ai-agents",
+    "legal-tech",
+    "vertical-ai",
+    "llm",
+    "automation",
+    "intake",
+    "saas-starter",
+    "dotxeven"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/pipeline.test.ts",
+    "dry-run": "tsx scripts/dry-run.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.4.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
